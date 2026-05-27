@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>视频观看</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, "Microsoft YaHei", sans-serif;
+      background: #f5f7fb;
+      color: #222;
+    }
+    .box {
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+    video {
+      width: 100%;
+      border-radius: 12px;
+      background: black;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>视频观看</h1>
+
+    <video controls playsinline preload="metadata">
+      <source src="https://eason-20060527.oss-cn-hangzhou.aliyuncs.com/4%E6%9C%882%E6%97%A5%283%29.mp4">
+      当前浏览器不支持视频播放。
+    </video>
+  </div>
+</body>
+</html>
